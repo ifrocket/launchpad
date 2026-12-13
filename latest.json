@@ -1,0 +1,16 @@
+﻿{
+    "tag":  "v0.0.15-beta",
+    "version":  "0.0.15-beta",
+    "prerelease":  true,
+    "exe":  {
+                "url":  "https://github.com/ifrocket/launchpad/releases/download/v0.0.15-beta/ifrocket-launchpad.exe",
+                "sha256":  "e2bfd178043d27a22ce3c3805a20a1a13ad4d21b13cb70cf08f0e19bdb78c57f",
+                "name":  "ifrocket-launchpad.exe"
+            },
+    "publishedAt":  "2026-12-13T16:10:47Z",
+    "zip":  {
+                "url":  "https://github.com/ifrocket/launchpad/releases/download/v0.0.15-beta/ifrocket-launchpad-v0.0.15-beta-win64-portable.zip",
+                "sha256":  "1ab0d21e4666a67dfe8340a420d76f210892f97e2de4af8cc66ccd43660a0b96",
+                "name":  "ifrocket-launchpad-v0.0.15-beta-win64-portable.zip"
+            }
+}
