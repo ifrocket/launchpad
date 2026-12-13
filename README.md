@@ -10,7 +10,7 @@ Built by [ifrocket](https://ifrocket.com/launchpad), **ifrocket.launchpad** give
 
 - **Portable & Clean by Design:** Runs directly from any folder. All server binaries, databases, logs, and configs stay inside `runtime/`, while your default web root lives cleanly beside it in `www/` (or anywhere on disk, such as `D:\sites`).
 - **One-Click Recommended Stack:** Automatically downloads and configures the latest **Apache HTTP Server**, **PHP 8.5** (with multi-version PHP support & instant switching), **MariaDB** (plus optional **MySQL**), and **phpMyAdmin**.
-- **Virtual Hosts & Safe `hosts` Management:** Create custom local domains (like `project.test` or `mysite`) with automatic Apache vhost generation and marker-safe Windows `hosts` updates.
+- **Projects with Local Domains:** Create a project in one step: a local domain (like `blog.test`), its folder, an optional MySQL/MariaDB database, automatic Apache vhost generation and marker-safe Windows `hosts` updates. Project cards open the site, folder, terminal, VS Code or phpMyAdmin with one click.
 - **Modules, PECL & Visual `php.ini`:** Toggle Apache modules (validated with `httpd -t` before reload), install ABI-matched PHP extensions (`redis`, `xdebug`, `imagick`, `apcu`, etc.), and tune `php.ini` using presets or raw editing.
 - **Full Site Backup Export:** Package any virtual host together with its files, dependencies, server configs, and SQL database dumps into a single portable `.zip`.
 - **Smart System Tray & Fluent Desktop UI:** Lightweight control panel with Light/Dark themes, Turkish / English / Russian localization, live RAM/CPU metrics, `Ctrl+K` command palette, log export, and built-in update notifications.
