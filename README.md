@@ -20,13 +20,13 @@ Built by [ifrocket](https://ifrocket.com/launchpad), **ifrocket.launchpad** give
 
 ## Download & Quick Start
 
-1. Download the latest **`ifrocket-launchpad.exe`** (or portable `.zip`) from the [Releases](https://github.com/ifrocket/launchpad/releases) page.
-2. Place it in a dedicated folder (e.g., `C:\Tools\ifrocket.launchpad\`) and run `ifrocket-launchpad.exe`.
+1. Download the latest **`launchpad.exe`** (or portable `.zip`) from the [Releases](https://github.com/ifrocket/launchpad/releases) page.
+2. Place it in a dedicated folder (e.g., `C:\Tools\ifrocket.launchpad\`) and run `launchpad.exe`.
 3. Click **Install with Recommended Settings** on the Dashboard (or install individual Apache, PHP, MariaDB/MySQL, and phpMyAdmin versions as needed).
 
 ### Updating Without Losing Your Sites
 - **In-App Updates:** When a new release is published here, **ifrocket.launchpad** notifies you automatically (configurable in *Settings*) and lets you update & restart in one click.
-- **Manual Updates:** Close running services via the tray menu (*Stop all services and quit*), replace `ifrocket-launchpad.exe` with the new version, and launch again — your `runtime/` binaries, databases, `www/`, and virtual hosts remain completely untouched.
+- **Manual Updates:** Close running services via the tray menu (*Stop all services and quit*), replace the old `.exe` with the new `launchpad.exe`, and launch again — your `runtime/` binaries, databases, `www/`, and virtual hosts remain completely untouched.
 
 ---
 
