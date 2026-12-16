@@ -12,6 +12,7 @@ Built by [ifrocket](https://ifrocket.com/launchpad), **ifrocket.launchpad** give
 - **One-Click Recommended Stack:** Automatically downloads and configures the latest **Apache HTTP Server**, **PHP 8.5** (with multi-version PHP support & instant switching), **MariaDB** (plus optional **MySQL**), and **phpMyAdmin**.
 - **Projects with Local Domains:** Create a project in one step: a local domain (like `blog.test`), its folder, an optional MySQL/MariaDB database, automatic Apache vhost generation and marker-safe Windows `hosts` updates. Project cards open the site, folder, terminal, VS Code or phpMyAdmin with one click.
 - **Modules, PECL & Visual `php.ini`:** Toggle Apache modules (validated with `httpd -t` before reload), install ABI-matched PHP extensions (`redis`, `xdebug`, `imagick`, `apcu`, etc.), and tune `php.ini` using presets or raw editing.
+- **FTP, FTPS & SFTP with a Code Editor:** Upload and download projects in a two-pane file browser, and edit local or server files in a built-in editor with syntax highlighting and search.
 - **Full Site Backup Export:** Package any virtual host together with its files, dependencies, server configs, and SQL database dumps into a single portable `.zip`.
 - **Smart System Tray & Fluent Desktop UI:** Lightweight control panel with Light/Dark themes, English, Turkish, Russian, German, French and Spanish localization, live RAM/CPU metrics, `Ctrl+K` command palette, log export, and built-in update notifications.
 
