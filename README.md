@@ -10,11 +10,30 @@ Built by [ifrocket](https://ifrocket.com/launchpad), **ifrocket.launchpad** give
 
 - **Portable & Clean by Design:** Runs directly from any folder. All server binaries, databases, logs, and configs stay inside `runtime/`, while your default web root lives cleanly beside it in `www/` (or anywhere on disk, such as `D:\sites`).
 - **One-Click Recommended Stack:** Automatically downloads and configures the latest **Apache HTTP Server**, **PHP 8.5** (with multi-version PHP support & instant switching), **MariaDB** (plus optional **MySQL**), and **phpMyAdmin**.
-- **Projects with Local Domains:** Create a project in one step: a local domain (like `blog.test`), its folder, an optional MySQL/MariaDB database, automatic Apache vhost generation and marker-safe Windows `hosts` updates. Project cards open the site, folder, terminal, VS Code or phpMyAdmin with one click.
-- **Modules, PECL & Visual `php.ini`:** Toggle Apache modules (validated with `httpd -t` before reload), install ABI-matched PHP extensions (`redis`, `xdebug`, `imagick`, `apcu`, etc.), and tune `php.ini` using presets or raw editing.
-- **FTP, FTPS & SFTP with a Code Editor:** Upload and download projects in a two-pane file browser, and edit local or server files in a built-in editor with syntax highlighting and search.
-- **Full Site Backup Export:** Package any virtual host together with its files, dependencies, server configs, and SQL database dumps into a single portable `.zip`.
-- **Smart System Tray & Fluent Desktop UI:** Lightweight control panel with Light/Dark themes, English, Turkish, Russian, German, French and Spanish localization, live RAM/CPU metrics, `Ctrl+K` command palette, log export, and built-in update notifications.
+- **Smart System Tray & Fluent Desktop UI:** Lightweight control panel with Light/Dark themes, live RAM/CPU metrics and server uptime, a `Ctrl+K` command palette, and in-app updates. Available in English, Turkish, Russian, German, French and Spanish.
+
+### Projects
+
+- **Local domains in one step:** Create a project with its own domain (like `blog.test`), folder, and an optional MySQL/MariaDB database. The Apache virtual host and the Windows `hosts` entry are set up for you.
+- **Projects that move with you:** Each project folder carries its name, domain, PHP version and extensions, and database name in a small `.lpd` folder. Copy it to another computer, choose *Add from Folder*, and launchpad recognizes the project and shows what differs there. Database contents are moved separately as `.sql`; passwords are never stored in the folder.
+- **Everything within reach:** Open the site, folder, terminal, VS Code or phpMyAdmin from the project card and its menu, and arrange projects by dragging, as a grid or a list.
+- **Full site backup:** Package a project with its files, dependencies, server configs and database dumps into a single `.zip`.
+
+### Databases
+
+- **MySQL and MariaDB side by side:** Install several versions; every release series keeps its own data.
+- **Move databases between versions and engines:** Switching can copy your databases to the new version, even from MySQL to MariaDB or back. The original stays where it was as a safety copy.
+
+### Code & Deploy
+
+- **FTP, FTPS & SFTP:** Upload and download projects in a two-pane file browser with drag and drop, progress and conflict handling. Passwords are encrypted with your Windows account.
+- **Built-in code editor:** Edit local files, server files and `php.ini` with syntax highlighting, search and unsaved-change protection.
+
+### Server Settings Without the Guesswork
+
+- **Modules, PECL & visual `php.ini`:** Toggle Apache modules, install PHP extensions that match your PHP build (`redis`, `xdebug`, `imagick`, `apcu`, etc.), and tune `php.ini` with a form, development and production profiles, or the full file.
+- **Safe by default:** Apache configurations are checked before they are applied, and a damaged project list is restored from its latest good copy.
+- **Readable logs:** Highlighted errors and warnings, search, and export.
 
 ---
 
