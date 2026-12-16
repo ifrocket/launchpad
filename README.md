@@ -26,7 +26,7 @@ Built by [ifrocket](https://ifrocket.com/launchpad), **ifrocket.launchpad** give
 
 ### Code & Deploy
 
-- **FTP, FTPS & SFTP:** Upload and download projects in a two-pane file browser with drag and drop, progress and conflict handling. Passwords are encrypted with your Windows account.
+- **FTP, FTPS & SFTP:** Upload and download projects in a two-pane file browser with drag and drop, progress and conflict handling. Move and copy files on the server, or connect to any server without a project. Passwords are encrypted with your Windows account.
 - **Built-in code editor:** Edit local files, server files and `php.ini` with syntax highlighting, search and unsaved-change protection.
 
 ### Server Settings Without the Guesswork
