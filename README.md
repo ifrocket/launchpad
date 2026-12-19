@@ -68,4 +68,4 @@ To update by hand, choose **Quit** from the tray menu, replace the old `.exe` wi
 - **Documentation:** [ifrocket.com/launchpad/docs](https://ifrocket.com/launchpad/docs/)
 - **Website:** [ifrocket.com/launchpad](https://ifrocket.com/launchpad)
 - **Releases and changelog:** [github.com/ifrocket/launchpad/releases](https://github.com/ifrocket/launchpad/releases)
-- **License:** [MIT](LICENSE) — by **ifrocket** ([ifrocket.com](https://ifrocket.com))
+- **License:** Freeware — free to use and share, not for sale. See [LICENSE](LICENSE). By **ifrocket** ([ifrocket.com](https://ifrocket.com))
