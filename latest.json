@@ -1,16 +1,16 @@
 ﻿{
-    "tag":  "v0.1.18-beta",
-    "version":  "0.1.18-beta",
+    "tag":  "v0.1.19-beta",
+    "version":  "0.1.19-beta",
     "prerelease":  true,
     "exe":  {
-                "url":  "https://github.com/ifrocket/launchpad/releases/download/v0.1.18-beta/launchpad.exe",
-                "sha256":  "9dcff9f83ea72777a557e642401d452f08209022ad38ff9a427be3df93ec3e5b",
+                "url":  "https://github.com/ifrocket/launchpad/releases/download/v0.1.19-beta/launchpad.exe",
+                "sha256":  "a1b856c69fb4d31a146ba5d31423f672f949701288e6ef518554c2b9eb63d91b",
                 "name":  "launchpad.exe"
             },
-    "publishedAt":  "2026-12-19T19:04:00Z",
+    "publishedAt":  "2026-12-20T22:29:17Z",
     "zip":  {
-                "url":  "https://github.com/ifrocket/launchpad/releases/download/v0.1.18-beta/ifrocket-launchpad-v0.1.18-beta-win64-portable.zip",
-                "sha256":  "a3b936901771a41fc0a5ecb52194993cc75cd4b32b3f1adf9e38691241ecef9d",
-                "name":  "ifrocket-launchpad-v0.1.18-beta-win64-portable.zip"
+                "url":  "https://github.com/ifrocket/launchpad/releases/download/v0.1.19-beta/ifrocket-launchpad-v0.1.19-beta-win64-portable.zip",
+                "sha256":  "29cddd71d57482838b3fc7cc0c654ca64eb49c699224f44da13ec5eceec9fbe1",
+                "name":  "ifrocket-launchpad-v0.1.19-beta-win64-portable.zip"
             }
 }
