@@ -75,6 +75,15 @@ The Software does not send personal data to ifrocket. It connects to GitHub
 to check for updates and to the official download sites of the components
 you choose to install.
 
+Once, on its first start, the Software sends an anonymous install record to
+ifrocket (https://ifrocket.com/appstats/). The record holds only: the name and
+version of the Software, its release channel, a random install id made for
+this record, the Windows version, the processor architecture and the language
+of the user interface. It holds no names, files, paths or project data. The
+server uses the connecting address only to look up the country and does not
+store the address. You can turn this off in Settings > Privacy; when it is off,
+nothing is sent.
+
 9. NO WARRANTY
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
