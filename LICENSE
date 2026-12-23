@@ -78,8 +78,9 @@ you choose to install.
 Once, on its first start, the Software sends an anonymous install record to
 ifrocket (https://ifrocket.com/appstats/). The record holds only: the name and
 version of the Software, its release channel, a random install id made for
-this record, the Windows version, the processor architecture and the language
-of the user interface. It holds no names, files, paths or project data. The
+this record, the platform (Windows) and its version, the processor
+architecture, the language of the user interface and the event (install).
+It holds no names, files, paths or project data. The
 server uses the connecting address only to look up the country and does not
 store the address. You can turn this off in Settings > Privacy; when it is off,
 nothing is sent.
